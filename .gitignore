@@ -1,0 +1,72 @@
+# ======================================
+# JustyChat .gitignore
+# ======================================
+
+# Environment Variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# SQLite
+*.db
+*.sqlite3
+
+# Uploads
+uploads/
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Expo / React Native
+.expo/
+.expo-shared/
+.web-build/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+
+# iOS
+ios/build/
+Pods/
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
